@@ -1,21 +1,18 @@
-name:Deploy
-on:Push
- 
+name: Deploy
+
+on: push
 
 jobs:
- run-command:
-   runs-on:ubanthu-latest
+  run-command:
+    runs-on: ubuntu-latest
 
-   steps:
-    -name:checkout repositry
-     uses:actions/checkout@v4
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-     -name:basic run commands
-      run:|
-       echo:"Triggerd on Push"
-
-        ls -la
-
-        python3 app.py
-      
+      - name: Basic run commands
+        run: |
+          echo "Triggered on Push"
+          ls -la
+          python3 app.py
  
