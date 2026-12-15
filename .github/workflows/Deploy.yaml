@@ -1,0 +1,21 @@
+name:Deploy
+on:Push
+ 
+
+jobs:
+ run-command:
+   runs-on:ubanthu-latest
+
+   steps:
+    -name:checkout repositry
+     uses:actions/checkout@v4
+
+     -name:basic run commands
+      run:|
+       echo:"Triggerd on Push"
+
+        ls -la
+
+        python3 main.py
+      
+ 
