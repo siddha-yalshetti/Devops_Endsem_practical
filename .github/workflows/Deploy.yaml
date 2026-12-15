@@ -14,5 +14,5 @@ jobs:
         run: |
           echo "Triggered on Push"
           ls -la
-          python3 app.py
+          python3 hello.py
  
